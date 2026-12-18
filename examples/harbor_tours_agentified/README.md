@@ -169,6 +169,9 @@ LLM provider.
 
 ## Hosting
 
+See the [Marrow Point deployment guide](../marrow_point_deployment.md) to publish
+the three agentified sites on separate HTTPS subdomains.
+
 Serve `agent-manifest.json`, `marrow_point_harbor_tours.network.json`,
 `links.json`, `agent-mcp.json`, `.well-known/nsdeploy.json` and
 `.well-known/nsdeploy-agent.json` with `Access-Control-Allow-Origin: *`. Serve

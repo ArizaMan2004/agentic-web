@@ -124,6 +124,11 @@ definitions each model call sends. After changing `little_oven_pizza.hocon` or
 `agent-manifest.json`, rebuild the generated files with the skill's
 `scripts/build_network.mjs` (see the comment at the top of the `.hocon` file).
 
+## Hosting
+
+See the [Marrow Point deployment guide](../marrow_point_deployment.md) to publish
+the three agentified sites on separate HTTPS subdomains.
+
 ## Files
 
 - `index.html`: semantic page structure, cart, checkout form and the assistant section.

@@ -129,6 +129,11 @@ In a browser, also look up `TW-7KQ2` / `Pell` and then `TW-7KQ2` / `Pel` in
 skill's `references/bundle_and_hosting.md` for `get_guesthouse_state`:
 `managedBooking` must be null.
 
+## Hosting
+
+See the [Marrow Point deployment guide](../marrow_point_deployment.md) to publish
+the three agentified sites on separate HTTPS subdomains.
+
 ## Files
 
 - `index.html`: rooms, availability search, booking form, manage booking and
